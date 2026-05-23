@@ -34,7 +34,7 @@
     "morgan": "1.10.1",
     "multer": "2.1.1",
     "passport": "0.7.0",
-    "qs": "6.15.1",
+    "qs": "6.15.2",
     "reflect-metadata": "0.2.2",
     "routing-controllers": "0.10.4",
     "routing-controllers-openapi": "^5.0.0",
